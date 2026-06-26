@@ -1,0 +1,6 @@
+{
+  "name": "Tebak Nama Hewan",
+  "description": "Game tebak nama hewan yang seru dengan fitur skor, waktu terbatas, nyawa, dan efek suara dinamis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
